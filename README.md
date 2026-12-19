@@ -13,7 +13,7 @@
 <sub>▸ Click any build to expand live demo & architecture</sub>
 
 <details>
-<summary><b>01 · Kuro</b> — [AI Systems] Voice AI for Windows · ▶ demo</summary>
+<summary><b>01 · Kuro</b> — [AI Systems] Runs Windows apps by voice (~100ms) · ▸ Demo</summary>
 
 <br>
 
@@ -32,7 +32,7 @@ Offline-capable voice AI assistant built on an async 4-stage pipeline: `wake wor
 </details>
 
 <details>
-<summary><b>02 · Conveyor</b> — [Backend] Fixed ~60% job race · Spring Boot · Redis</summary>
+<summary><b>02 · Conveyor</b> — [Backend] 60% failures → >95% under load · ▸ Demo</summary>
 
 <br>
 
@@ -49,7 +49,7 @@ Distributed async image-processing queue with Redis workers, PostgreSQL guards, 
 </details>
 
 <details>
-<summary><b>03 · OmniStream</b> — [Cloud & DevOps] HA AWS EKS · Terraform · Grafana</summary>
+<summary><b>03 · OmniStream</b> — [Cloud & DevOps] 10K events in 597ms (EKS) · ▸ Demo</summary>
 
 <br>
 
@@ -66,7 +66,7 @@ Highly available EKS platform with Terraform IaC, CI/CD automation, and real-tim
 </details>
 
 <details>
-<summary><b>04 · KAZU</b> — [AI Systems] Multi-agent workspace · Python · 20★</summary>
+<summary><b>04 · KAZU</b> — [AI Systems] Claude, GPT & Gemini side-by-side · 20+★</summary>
 
 <br>
 
@@ -85,7 +85,7 @@ Open-source cross-platform desktop workspace running multiple AI agents side-by-
 </details>
 
 <details>
-<summary><b>05 · AgroSense</b> — [Cloud & AI] Smart-farm IoT + ML · ESP32 · GCP</summary>
+<summary><b>05 · AgroSense</b> — [Cloud & AI] Crop-disease AI + live ESP32 · ▸ Demo</summary>
 
 <br>
 
