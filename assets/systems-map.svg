@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 332" width="920" height="332" role="img" aria-label="Goutham K Systems Architecture Map">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111824"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#1c2330"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .title { font-size: 12px; fill: #8b949e; font-weight: 500; }
+      .tag { font-size: 10.5px; font-weight: 700; letter-spacing: 0.4px; }
+      .proj { font-size: 13.5px; font-weight: 700; fill: #f0f6fc; }
+      .arrow { font-size: 12px; fill: #484f58; }
+      .desc { font-size: 11.5px; fill: #c9d1d9; }
+      .metric { font-size: 10.5px; font-weight: 600; }
+      .row-bg { fill: #161b22; stroke: #21262d; stroke-width: 1; }
+      .pulse { animation: pulseAnim 2.4s ease-in-out infinite; }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Terminal Window -->
+  <rect x="1" y="1" width="918" height="330" rx="12" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.2"/>
+
+  <!-- Top Chrome Bar -->
+  <path d="M 1 13 Q 1 1 13 1 L 907 1 Q 919 1 919 13 L 919 38 L 1 38 Z" fill="url(#barGrad)"/>
+  <line x1="1" y1="38" x2="919" y2="38" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Window Dots -->
+  <circle cx="22" cy="20" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="20" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="20" r="5.5" fill="#27c93f"/>
+
+  <!-- Terminal Header Text -->
+  <text x="78" y="24" class="mono title">goutham@systems:~/architecture --active</text>
+
+  <!-- Live Status Pill -->
+  <rect x="798" y="10" width="104" height="20" rx="10" fill="#13261d" stroke="#238636" stroke-width="1"/>
+  <circle cx="812" cy="20" r="3.5" fill="#3fb950" class="pulse"/>
+  <text x="822" y="23.5" class="mono" font-size="10.5" fill="#3fb950" font-weight="600">5 SYSTEMS</text>
+
+  <!-- ROW 01: KURO (Purple) -->
+  <g transform="translate(18, 52)">
+    <rect x="0" y="0" width="884" height="46" rx="8" class="row-bg"/>
+    <rect x="0" y="0" width="4" height="46" rx="2" fill="#a371f7"/>
+    <rect x="14" y="11" width="114" height="24" rx="6" fill="#251a3a" stroke="#6e40c9" stroke-width="1"/>
+    <text x="71" y="26.5" text-anchor="middle" class="mono tag" fill="#d2a8ff">01 AI AGENTS</text>
+    <text x="142" y="27.5" class="sans proj">Kuro</text>
+    <text x="234" y="27" class="mono arrow">--&gt;</text>
+    <text x="266" y="27" class="mono desc">Async 4-stage voice · ChromaDB RAG · Groq / Ollama failover</text>
+    <rect x="756" y="12" width="116" height="22" rx="6" fill="#1f1730" stroke="#6e40c9" stroke-width="0.8"/>
+    <text x="814" y="26.5" text-anchor="middle" class="mono metric" fill="#d2a8ff">~100ms TTS</text>
+  </g>
+
+  <!-- ROW 02: CONVEYOR (Blue) -->
+  <g transform="translate(18, 106)">
+    <rect x="0" y="0" width="884" height="46" rx="8" class="row-bg"/>
+    <rect x="0" y="0" width="4" height="46" rx="2" fill="#58a6ff"/>
+    <rect x="14" y="11" width="114" height="24" rx="6" fill="#13233a" stroke="#1f6feb" stroke-width="1"/>
+    <text x="71" y="26.5" text-anchor="middle" class="mono tag" fill="#79c0ff">02 BACKEND</text>
+    <text x="142" y="27.5" class="sans proj">Conveyor</text>
+    <text x="234" y="27" class="mono arrow">--&gt;</text>
+    <text x="266" y="27" class="mono desc">Spring Boot · 3 Redis workers · 2-layer lock · 30s reaper · DLQ</text>
+    <rect x="756" y="12" width="116" height="22" rx="6" fill="#122033" stroke="#1f6feb" stroke-width="0.8"/>
+    <text x="814" y="26.5" text-anchor="middle" class="mono metric" fill="#79c0ff">~10 jobs/s k6</text>
+  </g>
+
+  <!-- ROW 03: OMNISTREAM (Teal/Cyan) -->
+  <g transform="translate(18, 160)">
+    <rect x="0" y="0" width="884" height="46" rx="8" class="row-bg"/>
+    <rect x="0" y="0" width="4" height="46" rx="2" fill="#39c5cf"/>
+    <rect x="14" y="11" width="114" height="24" rx="6" fill="#112a2e" stroke="#1b7c83" stroke-width="1"/>
+    <text x="71" y="26.5" text-anchor="middle" class="mono tag" fill="#56d4dd">03 CLOUD/IaC</text>
+    <text x="142" y="27.5" class="sans proj">OmniStream</text>
+    <text x="234" y="27" class="mono arrow">--&gt;</text>
+    <text x="266" y="27" class="mono desc">HA AWS EKS (Terraform) · GitHub Actions · Prometheus / Grafana</text>
+    <rect x="756" y="12" width="116" height="22" rx="6" fill="#102529" stroke="#1b7c83" stroke-width="0.8"/>
+    <text x="814" y="26.5" text-anchor="middle" class="mono metric" fill="#56d4dd">16.7K evt/s</text>
+  </g>
+
+  <!-- ROW 04: KAZU (Amber/Orange) -->
+  <g transform="translate(18, 214)">
+    <rect x="0" y="0" width="884" height="46" rx="8" class="row-bg"/>
+    <rect x="0" y="0" width="4" height="46" rx="2" fill="#f0883e"/>
+    <rect x="14" y="11" width="114" height="24" rx="6" fill="#2e1e12" stroke="#bd561d" stroke-width="1"/>
+    <text x="71" y="26.5" text-anchor="middle" class="mono tag" fill="#ffa657">04 WORKSPACE</text>
+    <text x="142" y="27.5" class="sans proj">KAZU</text>
+    <text x="234" y="27" class="mono arrow">--&gt;</text>
+    <text x="266" y="27" class="mono desc">Python + QtWebEngine · Isolated multi-agent Spaces (Win/Mac/Linux)</text>
+    <rect x="756" y="12" width="116" height="22" rx="6" fill="#291b10" stroke="#bd561d" stroke-width="0.8"/>
+    <text x="814" y="26.5" text-anchor="middle" class="mono metric" fill="#ffa657">20+ stars</text>
+  </g>
+
+  <!-- ROW 05: AGROSENSE (Green) -->
+  <g transform="translate(18, 268)">
+    <rect x="0" y="0" width="884" height="46" rx="8" class="row-bg"/>
+    <rect x="0" y="0" width="4" height="46" rx="2" fill="#3fb950"/>
+    <rect x="14" y="11" width="114" height="24" rx="6" fill="#13261d" stroke="#238636" stroke-width="1"/>
+    <text x="71" y="26.5" text-anchor="middle" class="mono tag" fill="#56d364">05 ML + IoT</text>
+    <text x="142" y="27.5" class="sans proj">AgroSense</text>
+    <text x="234" y="27" class="mono arrow">--&gt;</text>
+    <text x="266" y="27" class="mono desc">ESP32 -&gt; Firebase · MobileNetV2 (13K imgs) · Random Forest · GCP</text>
+    <rect x="756" y="12" width="116" height="22" rx="6" fill="#12231b" stroke="#238636" stroke-width="0.8"/>
+    <text x="814" y="26.5" text-anchor="middle" class="mono metric" fill="#56d364">71.5% / 0.65 F1</text>
+  </g>
+</svg>
