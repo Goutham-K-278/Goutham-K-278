@@ -1,110 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 216" width="100%" role="img" aria-label="Goutham K - Backend, Cloud and AI Systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 228" width="100%" role="img" aria-label="Goutham K - Terminal Header">
   <defs>
-    <clipPath id="cardClip">
-      <rect width="840" height="216" rx="14" />
+    <clipPath id="termClip">
+      <rect width="840" height="228" rx="14" />
     </clipPath>
 
     <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080a0f" />
-      <stop offset="55%" stop-color="#0b0f17" />
-      <stop offset="100%" stop-color="#0d121d" />
+      <stop offset="0%" stop-color="#09080f" />
+      <stop offset="55%" stop-color="#0d0b16" />
+      <stop offset="100%" stop-color="#110e1c" />
     </linearGradient>
 
-    <radialGradient id="topGlow" cx="18%" cy="0%" r="58%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11" />
-      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.02" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    <linearGradient id="titleBarBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#110f1b" />
+      <stop offset="100%" stop-color="#151224" />
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="16%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.12" />
+      <stop offset="60%" stop-color="#c084fc" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="rightGlow" cx="88%" cy="48%" r="36%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    <radialGradient id="cornerGlow" cx="88%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
     </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0" />
+      <stop offset="22%" stop-color="#c084fc" stop-opacity="0.60" />
+      <stop offset="78%" stop-color="#d8b4fe" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#d8b4fe" stop-opacity="0" />
+    </linearGradient>
 
     <linearGradient id="rimStroke" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04" />
-    </linearGradient>
-
-    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
-      <stop offset="28%" stop-color="#38bdf8" stop-opacity="0.55" />
-      <stop offset="72%" stop-color="#38bdf8" stop-opacity="0.15" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#e9d5ff" stop-opacity="0.04" />
     </linearGradient>
 
     <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#94a3b8" fill-opacity="0.11" />
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#a78bfa" fill-opacity="0.11" />
     </pattern>
 
     <linearGradient id="gridFade" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
-      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.15" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.10" />
     </linearGradient>
 
     <mask id="gridMask">
-      <rect width="840" height="216" fill="url(#gridFade)" />
+      <rect width="840" height="228" fill="url(#gridFade)" />
     </mask>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Layered Obsidian Base -->
-    <rect width="840" height="216" fill="url(#canvasBg)" />
-    <rect width="840" height="216" fill="url(#dotGrid)" mask="url(#gridMask)" />
-    <rect width="840" height="216" fill="url(#topGlow)" />
-    <rect width="840" height="216" fill="url(#rightGlow)" />
+  <g clip-path="url(#termClip)">
+    <!-- Layered Obsidian-Lilac Terminal Canvas -->
+    <rect width="840" height="228" fill="url(#canvasBg)" />
+    <rect width="840" height="228" fill="url(#dotGrid)" mask="url(#gridMask)" />
+    <rect width="840" height="228" fill="url(#ambientGlow)" />
+    <rect width="840" height="228" fill="url(#cornerGlow)" />
 
-    <!-- Subtle Top Precision Highlight -->
-    <rect x="0" y="0" width="840" height="1.5" fill="url(#topHighlight)" />
+    <!-- Modern Terminal Title Bar -->
+    <rect width="840" height="38" fill="url(#titleBarBg)" />
+    <line x1="0" y1="38" x2="840" y2="38" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
+    <rect x="0" y="37.5" width="840" height="1.2" fill="url(#accentLine)" />
 
-    <!-- Top Metadata Strip (No macOS chrome) -->
-    <circle cx="34" cy="24" r="3.2" fill="#34d399">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite" />
+    <!-- Window Controls -->
+    <circle cx="24" cy="19" r="5" fill="#ff5f56" fill-opacity="0.9" />
+    <circle cx="42" cy="19" r="5" fill="#ffbd2e" fill-opacity="0.9" />
+    <circle cx="60" cy="19" r="5" fill="#27c93f" fill-opacity="0.9" />
+
+    <!-- Tab Title -->
+    <text x="420" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#7c7694">goutham@dev : ~/portfolio (zsh)</text>
+
+    <!-- Live Active Indicator -->
+    <circle cx="754" cy="19" r="3.2" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite" />
     </circle>
-    <text x="46" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8" letter-spacing="1.4">CHENNAI, IN</text>
-    <text x="808" y="27.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748b" letter-spacing="1.4">BACKEND · CLOUD · AI</text>
+    <text x="765" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#34d399" font-weight="500">active</text>
 
-    <line x1="32" y1="42" x2="808" y2="42" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
+    <!-- Prompt 1: whoami -->
+    <text x="30" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+      <tspan fill="#34d399" font-weight="600">goutham@github</tspan><tspan fill="#524d66">:</tspan><tspan fill="#c084fc" font-weight="600">~</tspan><tspan fill="#7c7694">$ </tspan><tspan fill="#f8fafc">whoami</tspan>
+    </text>
 
-    <!-- Right-side Minimal Architectural Topology Mark -->
-    <g transform="translate(744, 96)">
-      <line x1="-48" y1="0" x2="48" y2="0" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
-      <line x1="0" y1="-44" x2="0" y2="44" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
-      <circle cx="0" cy="0" r="40" fill="none" stroke="#38bdf8" stroke-opacity="0.10" stroke-width="1" />
-      <circle cx="0" cy="0" r="26" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4" />
-      <circle cx="0" cy="0" r="12" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1" />
-      <circle cx="26" cy="0" r="2.2" fill="#94a3b8" fill-opacity="0.55" />
-      <circle cx="-18.4" cy="-18.4" r="2.2" fill="#38bdf8" fill-opacity="0.7" />
-      <circle cx="0" cy="40" r="2.2" fill="#94a3b8" fill-opacity="0.4" />
-      <circle cx="0" cy="0" r="3.5" fill="#38bdf8">
-        <animate attributeName="opacity" values="0.95;0.4;0.95" dur="3.2s" repeatCount="indefinite" />
-      </circle>
-    </g>
+    <!-- Output 1: Identity & Focus -->
+    <text x="30" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+      <tspan fill="#f8fafc" font-size="16.5" font-weight="700">Goutham K</tspan><tspan fill="#3f3a52">  ·  </tspan><tspan fill="#a19bb8">Chennai, India</tspan><tspan fill="#3f3a52">  ·  </tspan><tspan fill="#d8b4fe" font-weight="500">Cloud &amp; DevOps, Backend, AI Systems</tspan>
+    </text>
 
-    <!-- Primary Editorial Identity -->
-    <text x="32" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f8fafc" letter-spacing="-0.8">Goutham K</text>
-    <text x="32" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Building fault-tolerant backends, cloud infrastructure, and local-first AI agents.</text>
+    <!-- Output 2: Sharp Engineering One-Liner -->
+    <text x="30" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#7c7694">
+      AWS EKS / Terraform infra, fault-tolerant queues, and local-first AI agents.
+    </text>
 
-    <!-- Unified Monochrome-Glass Project Index Strip -->
+    <!-- Prompt 2: ls featured -->
+    <text x="30" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+      <tspan fill="#34d399" font-weight="600">goutham@github</tspan><tspan fill="#524d66">:</tspan><tspan fill="#c084fc" font-weight="600">~</tspan><tspan fill="#7c7694">$ </tspan><tspan fill="#f8fafc">ls --featured </tspan><tspan fill="#c084fc">▋<animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite" /></tspan>
+    </text>
+
+    <!-- Unified Dark-Glass Featured Build Chips -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="middle">
-      <rect x="32" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
-      <text x="105.5" y="172"><tspan fill="#38bdf8" font-weight="600">01</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">Kuro</tspan></text>
+      <rect x="30" y="168" width="148" height="32" rx="7" fill="#131020" stroke="#28213d" stroke-width="1" />
+      <text x="104" y="188"><tspan fill="#c084fc" font-weight="600">01</tspan><tspan fill="#4a4263"> · </tspan><tspan fill="#ede9fe" font-weight="600">Kuro</tspan></text>
 
-      <rect x="189" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
-      <text x="262.5" y="172"><tspan fill="#38bdf8" font-weight="600">02</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">Conveyor</tspan></text>
+      <rect x="188" y="168" width="148" height="32" rx="7" fill="#131020" stroke="#28213d" stroke-width="1" />
+      <text x="262" y="188"><tspan fill="#c084fc" font-weight="600">02</tspan><tspan fill="#4a4263"> · </tspan><tspan fill="#ede9fe" font-weight="600">Conveyor</tspan></text>
 
-      <rect x="346" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
-      <text x="419.5" y="172"><tspan fill="#38bdf8" font-weight="600">03</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">OmniStream</tspan></text>
+      <rect x="346" y="168" width="148" height="32" rx="7" fill="#131020" stroke="#28213d" stroke-width="1" />
+      <text x="420" y="188"><tspan fill="#c084fc" font-weight="600">03</tspan><tspan fill="#4a4263"> · </tspan><tspan fill="#ede9fe" font-weight="600">OmniStream</tspan></text>
 
-      <rect x="503" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
-      <text x="576.5" y="172"><tspan fill="#38bdf8" font-weight="600">04</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">KAZU</tspan></text>
+      <rect x="504" y="168" width="148" height="32" rx="7" fill="#131020" stroke="#28213d" stroke-width="1" />
+      <text x="578" y="188"><tspan fill="#c084fc" font-weight="600">04</tspan><tspan fill="#4a4263"> · </tspan><tspan fill="#ede9fe" font-weight="600">KAZU</tspan></text>
 
-      <rect x="660" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
-      <text x="733.5" y="172"><tspan fill="#38bdf8" font-weight="600">05</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">AgroSense</tspan></text>
+      <rect x="662" y="168" width="148" height="32" rx="7" fill="#131020" stroke="#28213d" stroke-width="1" />
+      <text x="736" y="188"><tspan fill="#c084fc" font-weight="600">05</tspan><tspan fill="#4a4263"> · </tspan><tspan fill="#ede9fe" font-weight="600">AgroSense</tspan></text>
     </g>
   </g>
 
   <!-- Crisp Machined Rim -->
-  <rect x="0.5" y="0.5" width="839" height="215" rx="14" fill="none" stroke="url(#rimStroke)" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="839" height="227" rx="14" fill="none" stroke="url(#rimStroke)" stroke-width="1" />
 </svg>
