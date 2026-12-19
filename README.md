@@ -17,7 +17,7 @@
 
 <br>
 
-Local-first agentic voice assistant built on an async 4-stage pipeline: `wake word → STT → LLM intent → parallel TTS + OS action`. &nbsp; <a href="https://github.com/Goutham-K-278/Kuro">↗ Open repo</a>
+Offline-capable voice AI assistant built on an async 4-stage pipeline: `wake word → STT → LLM intent → parallel TTS + OS action`. &nbsp; <a href="https://github.com/Goutham-K-278/Kuro">↗ Open repo</a>
 
 <p align="center">
   <img src="./assets/kuro-demo.gif" width="560" alt="Kuro voice assistant demo" />

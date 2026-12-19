@@ -91,7 +91,7 @@
 
     <!-- Output 2: Sharp Engineering One-Liner -->
     <text x="30" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#7c7694">
-      AWS EKS / Terraform infra, fault-tolerant queues, and local-first AI agents.
+      AWS EKS / Terraform infra, low-latency AI agents, and fault-tolerant queues.
     </text>
 
     <!-- Prompt 2: ls featured -->
