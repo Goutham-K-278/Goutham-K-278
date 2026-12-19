@@ -1,161 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 224" width="920" height="224" role="img" aria-label="Goutham K - Backend, Cloud and AI Systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 216" width="100%" role="img" aria-label="Goutham K - Backend, Cloud and AI Systems">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="55%" stop-color="#0f1621"/>
-      <stop offset="100%" stop-color="#111824"/>
-    </linearGradient>
-    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#161b22"/>
-      <stop offset="100%" stop-color="#1c2330"/>
-    </linearGradient>
-    <linearGradient id="accentStrip" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#a371f7"/>
-      <stop offset="33%" stop-color="#58a6ff"/>
-      <stop offset="66%" stop-color="#39c5cf"/>
-      <stop offset="100%" stop-color="#3fb950"/>
-    </linearGradient>
-    <radialGradient id="glowPurple" cx="12%" cy="55%" r="48%">
-      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowCyan" cx="88%" cy="48%" r="46%">
-      <stop offset="0%" stop-color="#39c5cf" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#39c5cf" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowBlue" cx="50%" cy="95%" r="55%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#21262d" stroke-width="0.6" stroke-opacity="0.45"/>
-    </pattern>
-    <clipPath id="bodyClip">
-      <path d="M 1 38 L 919 38 L 919 211 Q 919 223 907 223 L 13 223 Q 1 223 1 211 Z"/>
+    <clipPath id="cardClip">
+      <rect width="840" height="216" rx="14" />
     </clipPath>
-    <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-      .chrome-title { font-size: 12px; fill: #8b949e; font-weight: 500; }
-      .prompt { font-size: 12px; font-weight: 600; }
-      .hero-name { font-size: 40px; font-weight: 800; fill: #f0f6fc; letter-spacing: -0.6px; }
-      .hero-role { font-size: 16px; font-weight: 600; fill: #79c0ff; letter-spacing: 0.1px; }
-      .hero-sub { font-size: 12px; fill: #9ba5b1; }
-      .pill-text { font-size: 10px; font-weight: 700; letter-spacing: 0.5px; }
-      .card-hdr { font-size: 10.5px; fill: #8b949e; font-weight: 600; letter-spacing: 0.4px; }
-      .stat-key { font-size: 11px; fill: #8b949e; }
-      .stat-val { font-size: 11.5px; font-weight: 700; }
-      .pulse { animation: pulseAnim 2.4s ease-in-out infinite; }
-      .blink { animation: blinkAnim 1.2s steps(2, start) infinite; }
-      @keyframes pulseAnim {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
-      }
-      @keyframes blinkAnim {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
-      }
-    </style>
+
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080a0f" />
+      <stop offset="55%" stop-color="#0b0f17" />
+      <stop offset="100%" stop-color="#0d121d" />
+    </linearGradient>
+
+    <radialGradient id="topGlow" cx="18%" cy="0%" r="58%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11" />
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="rightGlow" cx="88%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="rimStroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04" />
+    </linearGradient>
+
+    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="28%" stop-color="#38bdf8" stop-opacity="0.55" />
+      <stop offset="72%" stop-color="#38bdf8" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#94a3b8" fill-opacity="0.11" />
+    </pattern>
+
+    <linearGradient id="gridFade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.15" />
+    </linearGradient>
+
+    <mask id="gridMask">
+      <rect width="840" height="216" fill="url(#gridFade)" />
+    </mask>
   </defs>
 
-  <!-- Outer Terminal Window -->
-  <rect x="1" y="1" width="918" height="222" rx="12" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.2"/>
+  <g clip-path="url(#cardClip)">
+    <!-- Layered Obsidian Base -->
+    <rect width="840" height="216" fill="url(#canvasBg)" />
+    <rect width="840" height="216" fill="url(#dotGrid)" mask="url(#gridMask)" />
+    <rect width="840" height="216" fill="url(#topGlow)" />
+    <rect width="840" height="216" fill="url(#rightGlow)" />
 
-  <!-- Subtle Grid + Ambient Glows -->
-  <g clip-path="url(#bodyClip)">
-    <rect x="1" y="38" width="918" height="185" fill="url(#grid)"/>
-    <rect x="1" y="38" width="918" height="185" fill="url(#glowPurple)"/>
-    <rect x="1" y="38" width="918" height="185" fill="url(#glowCyan)"/>
-    <rect x="1" y="38" width="918" height="185" fill="url(#glowBlue)"/>
-    <!-- Bottom Accent Hairline -->
-    <rect x="1" y="219.5" width="918" height="2.5" fill="url(#accentStrip)" opacity="0.85"/>
-  </g>
+    <!-- Subtle Top Precision Highlight -->
+    <rect x="0" y="0" width="840" height="1.5" fill="url(#topHighlight)" />
 
-  <!-- Crisp Outer Border above clipped glows -->
-  <rect x="1" y="1" width="918" height="222" rx="12" fill="none" stroke="#30363d" stroke-width="1.2"/>
+    <!-- Top Metadata Strip (No macOS chrome) -->
+    <circle cx="34" cy="24" r="3.2" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="46" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8" letter-spacing="1.4">CHENNAI, IN</text>
+    <text x="808" y="27.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748b" letter-spacing="1.4">BACKEND · CLOUD · AI</text>
 
-  <!-- Top Chrome Bar -->
-  <path d="M 1 13 Q 1 1 13 1 L 907 1 Q 919 1 919 13 L 919 38 L 1 38 Z" fill="url(#barGrad)"/>
-  <line x1="1" y1="38" x2="919" y2="38" stroke="#21262d" stroke-width="1"/>
+    <line x1="32" y1="42" x2="808" y2="42" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
 
-  <!-- Window Dots -->
-  <circle cx="22" cy="20" r="5.5" fill="#ff5f56"/>
-  <circle cx="40" cy="20" r="5.5" fill="#ffbd2e"/>
-  <circle cx="58" cy="20" r="5.5" fill="#27c93f"/>
+    <!-- Right-side Minimal Architectural Topology Mark -->
+    <g transform="translate(744, 96)">
+      <line x1="-48" y1="0" x2="48" y2="0" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
+      <line x1="0" y1="-44" x2="0" y2="44" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
+      <circle cx="0" cy="0" r="40" fill="none" stroke="#38bdf8" stroke-opacity="0.10" stroke-width="1" />
+      <circle cx="0" cy="0" r="26" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4" />
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1" />
+      <circle cx="26" cy="0" r="2.2" fill="#94a3b8" fill-opacity="0.55" />
+      <circle cx="-18.4" cy="-18.4" r="2.2" fill="#38bdf8" fill-opacity="0.7" />
+      <circle cx="0" cy="40" r="2.2" fill="#94a3b8" fill-opacity="0.4" />
+      <circle cx="0" cy="0" r="3.5" fill="#38bdf8">
+        <animate attributeName="opacity" values="0.95;0.4;0.95" dur="3.2s" repeatCount="indefinite" />
+      </circle>
+    </g>
 
-  <!-- Chrome Bar Title -->
-  <text x="78" y="24" class="mono chrome-title">goutham@github:~/profile --readme</text>
+    <!-- Primary Editorial Identity -->
+    <text x="32" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f8fafc" letter-spacing="-0.8">Goutham K</text>
+    <text x="32" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Building fault-tolerant backends, cloud infrastructure, and local-first AI agents.</text>
 
-  <!-- Right Status Pill -->
-  <rect x="784" y="10" width="118" height="20" rx="10" fill="#13261d" stroke="#238636" stroke-width="1"/>
-  <circle cx="798" cy="20" r="3.5" fill="#3fb950" class="pulse"/>
-  <text x="808" y="23.5" class="mono" font-size="10" fill="#3fb950" font-weight="600">CHENNAI, IN</text>
+    <!-- Unified Monochrome-Glass Project Index Strip -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" text-anchor="middle">
+      <rect x="32" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
+      <text x="105.5" y="172"><tspan fill="#38bdf8" font-weight="600">01</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">Kuro</tspan></text>
 
-  <!-- Left Hero Block -->
-  <g transform="translate(36, 62)">
-    <!-- Prompt -->
-    <text x="0" y="12" class="mono prompt" fill="#3fb950">$</text>
-    <text x="14" y="12" class="mono prompt" fill="#c9d1d9">whoami</text>
-    <rect x="66" y="1" width="7" height="13" rx="1" fill="#3fb950" class="blink"/>
+      <rect x="189" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
+      <text x="262.5" y="172"><tspan fill="#38bdf8" font-weight="600">02</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">Conveyor</tspan></text>
 
-    <!-- Name -->
-    <text x="0" y="60" class="sans hero-name">Goutham K</text>
+      <rect x="346" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
+      <text x="419.5" y="172"><tspan fill="#38bdf8" font-weight="600">03</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">OmniStream</tspan></text>
 
-    <!-- Role -->
-    <text x="0" y="86" class="sans hero-role">Backend, Cloud &amp; AI Systems</text>
+      <rect x="503" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
+      <text x="576.5" y="172"><tspan fill="#38bdf8" font-weight="600">04</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">KAZU</tspan></text>
 
-    <!-- Tagline -->
-    <text x="0" y="108" class="mono hero-sub">Local-first AI agents · distributed queues · IaC on AWS EKS</text>
-
-    <!-- Domain Pills matching systems-map.svg palette -->
-    <g transform="translate(0, 124)">
-      <rect x="0" y="0" width="96" height="24" rx="6" fill="#251a3a" stroke="#6e40c9" stroke-width="1"/>
-      <text x="48" y="15.5" text-anchor="middle" class="mono pill-text" fill="#d2a8ff">AI AGENTS</text>
-
-      <rect x="106" y="0" width="92" height="24" rx="6" fill="#13233a" stroke="#1f6feb" stroke-width="1"/>
-      <text x="152" y="15.5" text-anchor="middle" class="mono pill-text" fill="#79c0ff">BACKEND</text>
-
-      <rect x="208" y="0" width="106" height="24" rx="6" fill="#112a2e" stroke="#1b7c83" stroke-width="1"/>
-      <text x="261" y="15.5" text-anchor="middle" class="mono pill-text" fill="#56d4dd">CLOUD / IaC</text>
-
-      <rect x="324" y="0" width="104" height="24" rx="6" fill="#2e1e12" stroke="#bd561d" stroke-width="1"/>
-      <text x="376" y="15.5" text-anchor="middle" class="mono pill-text" fill="#ffa657">WORKSPACE</text>
-
-      <rect x="438" y="0" width="90" height="24" rx="6" fill="#13261d" stroke="#238636" stroke-width="1"/>
-      <text x="483" y="15.5" text-anchor="middle" class="mono pill-text" fill="#56d364">ML + IoT</text>
+      <rect x="660" y="152" width="147" height="32" rx="7" fill="#0f1522" stroke="#1e293b" stroke-width="1" />
+      <text x="733.5" y="172"><tspan fill="#38bdf8" font-weight="600">05</tspan><tspan fill="#334155"> · </tspan><tspan fill="#e2e8f0" font-weight="600">AgroSense</tspan></text>
     </g>
   </g>
 
-  <!-- Right Telemetry Summary Card -->
-  <g transform="translate(612, 58)">
-    <rect x="0" y="0" width="272" height="152" rx="8" fill="#161b22" fill-opacity="0.92" stroke="#21262d" stroke-width="1"/>
-    <rect x="0" y="0" width="272" height="28" rx="8" fill="#1c2330"/>
-    <rect x="0" y="18" width="272" height="10" fill="#1c2330"/>
-    <line x1="0" y1="28" x2="272" y2="28" stroke="#21262d" stroke-width="1"/>
-    <text x="14" y="18" class="mono card-hdr">BENCHMARKS</text>
-    <text x="258" y="18" text-anchor="end" class="mono" font-size="10" fill="#3fb950">VERIFIED</text>
-
-    <!-- Stat 1: Kuro -->
-    <circle cx="17" cy="43.5" r="3" fill="#a371f7"/>
-    <text x="28" y="47" class="mono stat-key">Kuro TTS</text>
-    <text x="258" y="47" text-anchor="end" class="mono stat-val" fill="#d2a8ff">~100ms</text>
-    <line x1="14" y1="59" x2="258" y2="59" stroke="#21262d" stroke-width="0.7"/>
-
-    <!-- Stat 2: Conveyor -->
-    <circle cx="17" cy="74.5" r="3" fill="#58a6ff"/>
-    <text x="28" y="78" class="mono stat-key">Conveyor k6</text>
-    <text x="258" y="78" text-anchor="end" class="mono stat-val" fill="#79c0ff">~10 jobs/s</text>
-    <line x1="14" y1="90" x2="258" y2="90" stroke="#21262d" stroke-width="0.7"/>
-
-    <!-- Stat 3: OmniStream -->
-    <circle cx="17" cy="105.5" r="3" fill="#39c5cf"/>
-    <text x="28" y="109" class="mono stat-key">OmniStream</text>
-    <text x="258" y="109" text-anchor="end" class="mono stat-val" fill="#56d4dd">16.7K evt/s</text>
-    <line x1="14" y1="121" x2="258" y2="121" stroke="#21262d" stroke-width="0.7"/>
-
-    <!-- Stat 4: KAZU -->
-    <circle cx="17" cy="136.5" r="3" fill="#f0883e"/>
-    <text x="28" y="140" class="mono stat-key">KAZU OSS</text>
-    <text x="258" y="140" text-anchor="end" class="mono stat-val" fill="#ffa657">20+ stars</text>
-  </g>
+  <!-- Crisp Machined Rim -->
+  <rect x="0.5" y="0.5" width="839" height="215" rx="14" fill="none" stroke="url(#rimStroke)" stroke-width="1" />
 </svg>

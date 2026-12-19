@@ -8,12 +8,6 @@
   Chennai, India
 </p>
 
-### Systems architecture
-
-<div align="center">
-  <img src="./assets/systems-map.svg" alt="Goutham K Systems Architecture Map" width="100%" />
-</div>
-
 ### Featured build · 01 Kuro
 
 [**Kuro**](https://github.com/Goutham-K-278/Kuro) is a local-first, agentic voice desktop assistant built around an async 4-stage pipeline (`wake word -> STT -> LLM intent parsing -> parallel TTS + OS action`).
