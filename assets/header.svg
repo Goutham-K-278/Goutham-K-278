@@ -86,7 +86,7 @@
 
     <!-- Output 1: Identity & Focus -->
     <text x="30" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
-      <tspan fill="#f8fafc" font-size="16.5" font-weight="700">Goutham K</tspan><tspan fill="#3f3a52">  ·  </tspan><tspan fill="#a19bb8">Chennai, India</tspan><tspan fill="#3f3a52">  ·  </tspan><tspan fill="#d8b4fe" font-weight="500">Cloud &amp; DevOps, Backend, AI Systems</tspan>
+      <tspan fill="#f8fafc" font-size="16.5" font-weight="700">Goutham K</tspan><tspan fill="#3f3a52">  ·  </tspan><tspan fill="#a19bb8">Chennai, India</tspan><tspan fill="#3f3a52">  ·  </tspan><tspan fill="#d8b4fe" font-weight="500">Cloud &amp; DevOps, AI Systems, Backend</tspan>
     </text>
 
     <!-- Output 2: Sharp Engineering One-Liner -->

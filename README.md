@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Goutham K - Backend, Cloud and AI Systems" width="100%" />
+  <img src="./assets/header.svg" alt="Goutham K - Cloud &amp; DevOps, AI Systems, Backend" width="100%" />
 </div>
 
 <p align="center">
@@ -8,38 +8,39 @@
   Chennai, India
 </p>
 
-### Featured build · 01 Kuro
+### Builds
 
-[**Kuro**](https://github.com/Goutham-K-278/Kuro) is a local-first, agentic voice desktop assistant built around an async 4-stage pipeline (`wake word -> STT -> LLM intent parsing -> parallel TTS + OS action`).
-
-<div align="center">
-  <img src="./assets/kuro-demo.gif" alt="Kuro voice assistant demo typing binary search code into Notepad" width="88%" />
-</div>
-
-- **Dual-LLM resilience:** Routes requests through **Groq** with 30s health pings and fails over automatically to local **Gemma 4** on **Ollama** when offline or rate-limited.
-- **On-device speech & memory:** Delivers **~100ms** first-word TTS locally via **Kokoro-ONNX**, transcribes with **Distil-Whisper**, cuts VRAM with **TFLite**, and persists long-term conversation context in **ChromaDB** RAG memory.
-- **Desktop automation:** Controls Windows apps (Notepad, WhatsApp, Spotify, system tools) using **pywinauto** and **Florence-2** visual grounding.
-
-`Python · FastAPI · WebSockets · ChromaDB · Groq · Ollama · Distil-Whisper · Kokoro-ONNX · Florence-2 · pywinauto`
-
-### Selected builds
-
-| # | Project | Domain | Engineering proof |
-| :--- | :--- | :--- | :--- |
-| **01** | [**Kuro**](https://github.com/Goutham-K-278/Kuro) | AI Systems | Async 4-stage voice pipeline, **~100ms** on-device TTS (Kokoro-ONNX), ChromaDB RAG, and Groq / local Ollama failover. |
-| **02** | [**Conveyor**](https://github.com/Goutham-K-278/Conveyor) | Backend / Distributed | Fixed a post-commit race failing **~60%** of jobs under load; **~10 jobs/s**, p95 **4.5s**, **>95%** success at 50 concurrent users (k6). |
-| **03** | [**OmniStream**](https://github.com/Goutham-K-278/OmniStream) | Cloud / SRE | Provisioned HA **AWS EKS** via Terraform with GitHub Actions CI/CD, Helm Prometheus/Grafana, and **16.7K events/s** burst ingestion. |
-| **04** | [**KAZU**](https://github.com/Goutham-K-278/KAZU) | Desktop / Python | Open-source multi-agent workspace running Claude, ChatGPT, and Gemini side-by-side in isolated Spaces across Win/Mac/Linux (**20+ stars**). |
-| **05** | [**AgroSense**](https://github.com/Goutham-K-278/AgroSense) | ML + IoT | MobileNetV2 trained on **13K** crop images (**71.5%** val acc., **0.65** macro-F1), ESP32 to Firebase telemetry, bilingual Tamil/English UI, and GCP CI/CD. |
+<sub>▸ Click any build to expand live demo & architecture</sub>
 
 <details>
-<summary><b>02 · Conveyor demo & architecture</b> (Spring Boot · Redis · PostgreSQL · k6)</summary>
+<summary><b>01 · Kuro</b> — Voice AI that controls Windows (<code>▶ demo</code> · Groq · Ollama · RAG)</summary>
 
-<br />
+<br>
 
-<div align="center">
-  <img src="./assets/conveyor-demo.gif" alt="Conveyor distributed job processing batch demo" width="88%" />
-</div>
+Local-first agentic voice assistant built on an async 4-stage pipeline: `wake word → STT → LLM intent → parallel TTS + OS action`. &nbsp; <a href="https://github.com/Goutham-K-278/Kuro">↗ Open repo</a>
+
+<p align="center">
+  <img src="./assets/kuro-demo.gif" width="560" alt="Kuro voice assistant demo" />
+</p>
+
+* **Dual-LLM failover:** Routes through **Groq** (`30s` health pings) and auto-falls back to local **Gemma 4** on **Ollama** when offline or rate-limited.
+* **On-device speech & memory:** **~100ms** first-word TTS (**Kokoro-ONNX**), **Distil-Whisper** STT, **TFLite** VRAM cut, and **ChromaDB** RAG memory.
+* **GUI automation:** Controls **Notepad**, **WhatsApp**, **Spotify**, and system tools via **pywinauto** + **Florence-2** visual grounding.
+
+`Python` · `FastAPI` · `WebSockets` · `ChromaDB` · `Groq` · `Ollama` · `Distil-Whisper` · `Kokoro-ONNX` · `Florence-2` · `pywinauto`
+
+</details>
+
+<details>
+<summary><b>02 · Conveyor</b> — Fixed ~60% job race at scale (Spring Boot · Redis · k6)</summary>
+
+<br>
+
+Distributed async image-processing queue with Redis workers, PostgreSQL guards, and k6 load verification. &nbsp; <a href="https://github.com/Goutham-K-278/Conveyor">↗ Open repo</a>
+
+<p align="center">
+  <img src="./assets/conveyor-demo.gif" width="560" alt="Conveyor distributed job processing batch demo" />
+</p>
 
 - **Fault-tolerant async queue:** Spring Boot API dispatching image jobs (thumbnails, compression, EXIF) across **3 Redis workers** with JWT auth and Flyway migrations across 6 Docker Compose services.
 - **Zero duplicate execution:** Enforces a two-layer claim guard (**Redis lock + conditional PostgreSQL update**) plus a **30s reaper** that requeues stuck jobs, retries failures, and routes poison messages to a **dead-letter queue** after 3 attempts.
@@ -48,13 +49,15 @@
 </details>
 
 <details>
-<summary><b>03 · OmniStream demo & architecture</b> (AWS EKS · Terraform · GitHub Actions · Prometheus / Grafana)</summary>
+<summary><b>03 · OmniStream</b> — HA AWS EKS + observability (Terraform · Helm · Grafana)</summary>
 
-<br />
+<br>
 
-<div align="center">
-  <img src="./assets/omnistream-demo.gif" alt="OmniStream stress test, live metrics, and Grafana Prometheus demo" width="88%" />
-</div>
+Highly available EKS platform with Terraform IaC, CI/CD automation, and real-time telemetry ingestion. &nbsp; <a href="https://github.com/Goutham-K-278/OmniStream">↗ Open repo</a>
+
+<p align="center">
+  <img src="./assets/omnistream-demo.gif" width="560" alt="OmniStream stress test, live metrics, and Grafana Prometheus demo" />
+</p>
 
 - **Infrastructure as Code:** Provisioned a highly available **AWS EKS** cluster via **Terraform** and scaled node capacity to prevent pod evictions under burst load.
 - **Real-time telemetry & stress testing:** Built a live telemetry and log ingestion dashboard handling **10,000 events + 9,950 logs in 597ms** (`16,750 events/s`, `100%` success) with multi-source tracking and log filtering.
@@ -63,14 +66,16 @@
 </details>
 
 <details>
-<summary><b>04 · KAZU architecture</b> (Python · QtWebEngine · Multi-Agent Workspace · 20+ stars)</summary>
+<summary><b>04 · KAZU</b> — Multi-agent workspace (Python · QtWebEngine · 20★)</summary>
 
-<br />
+<br>
+
+Open-source cross-platform desktop workspace running multiple AI agents side-by-side in isolated Spaces. &nbsp; <a href="https://github.com/Goutham-K-278/KAZU">↗ Open repo</a>
 
 <!-- Drop assets/kazu-demo.gif into your repo and uncomment the block below:
-<div align="center">
-  <img src="./assets/kazu-demo.gif" alt="KAZU multi-agent desktop workspace demo" width="88%" />
-</div>
+<p align="center">
+  <img src="./assets/kazu-demo.gif" width="560" alt="KAZU multi-agent desktop workspace demo" />
+</p>
 -->
 
 - **Isolated multi-agent Spaces:** Runs Claude, ChatGPT, Gemini, and custom web tools side-by-side in isolated sessions with a Command Palette (`Ctrl+K`) and Draft Composer (`Ctrl+Shift+B`).
@@ -80,13 +85,15 @@
 </details>
 
 <details>
-<summary><b>05 · AgroSense demo & architecture</b> (TensorFlow · ESP32 · Firebase · GCP CI/CD)</summary>
+<summary><b>05 · AgroSense</b> — Smart-farm AI + ESP32 IoT (TensorFlow · Firebase · GCP)</summary>
 
-<br />
+<br>
 
-<div align="center">
-  <img src="./assets/agrosense-demo.gif" alt="AgroSense soil telemetry, crop disease detection, and Tamil UI demo" width="88%" />
-</div>
+Edge-to-cloud soil telemetry, crop-disease computer vision, and bilingual Tamil/English farmer UI. &nbsp; <a href="https://github.com/Goutham-K-278/AgroSense">↗ Open repo</a>
+
+<p align="center">
+  <img src="./assets/agrosense-demo.gif" width="560" alt="AgroSense soil telemetry, crop disease detection, and Tamil UI demo" />
+</p>
 
 - **Edge-to-cloud telemetry:** ESP32 sensor network streaming live soil moisture, temperature, and NPK readings to **Firebase Realtime Database** with a rule-based deficiency alert engine.
 - **Computer vision & tabular ML:** **MobileNetV2** crop-disease classifier trained on **13K images** (**71.5%** val acc., **0.65** macro-F1) with test-time augmentation, paired with a **Random Forest** crop recommender.
